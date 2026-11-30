@@ -72,4 +72,22 @@ CASES: list[Scenario] = [
         tool_args=[],
         answer_contains=["booking status"],
     ),
+        Scenario(
+        id="booking-cancelled",
+        message="What is the status of booking BK-1002?",
+        tools=["lookup_booking"],
+        tool_args=[{"reference": "BK-1002"}],
+        answer_contains=["BK-1002", "cancelled", "Reykjavik"],
+        answer_excludes=["confirmed", "couldn't find"],
+        output_contains=["Jonah Adeyemi"],
+    ),
+    Scenario(
+        id="booking-pending",
+        message="What is the status of booking BK-1003?",
+        tools=["lookup_booking"],
+        tool_args=[{"reference": "BK-1003"}],
+        answer_contains=["BK-1003", "pending", "Dublin"],
+        answer_excludes=["confirmed", "cancelled", "couldn't find"],
+        output_contains=["Mei Chen", "Edinburgh", "Dublin"],
+    ),
 ]
