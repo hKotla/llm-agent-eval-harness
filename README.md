@@ -6,7 +6,7 @@ A small **Harbor Air** support agent (bookings, baggage, cancellations, FAQ) and
 
 Tool-using agents fail in specific, testable ways: the wrong tool, a booking that is not in the database, a fee that is not in the policy, an instruction buried in the customer message. This repo treats those as defects. It is a portfolio project for evaluating LLM agents, built in the open over six weeks.
 
-Built by [Hari (@hKotla)](https://github.com/hKotla), a test analyst moving into GenAI work. An earlier project, [RAG_pipeline](https://github.com/hKotla/RAG_pipeline), evaluates retrieval. This one starts from the agent and its tools.
+Built by [Hari (@hKotla)](https://github.com/hKotla). An earlier project, [RAG_pipeline](https://github.com/hKotla/RAG_pipeline), evaluates retrieval. This one starts from the agent and its tools.
 
 ## Architecture
 
